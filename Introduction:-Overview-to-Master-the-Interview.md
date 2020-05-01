@@ -39,3 +39,7 @@ email hunter.. why you want to work for company? send personal website, why you 
 ask to come by to their office to chat about there career and to learn from them.
 
 Where to find jobs? 
+
+When to start applying? not win lose fail pass but skill you can improve and get better at practicing is the key sooner u start interviewing the better! readiness calculating readiness and salary of developer when to know backend or frontend engineer? technologies and years of experience. trying to filter weak candidates. just guideline of type of work you will be doing not type of work done in past. need some fundamentals before start applying? do you know fundamental building blocks of programming like data structures and algorithms. build something more then hello world or to do list? build something that solve problem similar to what company is trying to build? your skills will continue to grow. once you meet baseline rest comes down to non technical parts.if you never ask the answer is always no. if you wait until you're ready you are already applying too late.
+
+Section summary. pick 5-10 companies and fully target and focus on applying to them.quality over quantity. time better spent in focusing your approach. 
