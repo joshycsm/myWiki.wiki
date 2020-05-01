@@ -26,3 +26,16 @@ Create session management with authenticated routes, deploy with docker, use red
 
 can submit to hackernoon.
 
+Write about portfolio projects... talk about website and how you built in. talk about open source or hackathon on github. write about tech a company you're interested in is using. ability to manage ppl and communicate well with others.
+
+Do you have past experience? Have you made good decisions in the past?Have you worked on a challenging problem and solved them???
+
+What a portfolio should be? A WAY FOR you to showcase your big projects and demonstrate your value. reflect what job you want.
+
+Emails: Hey blank,
+I saw your presentation at blank last year on Youtube. Great stuff; loved what you did with blank, in particular blank. I'm also a blank developer. I noticed your company is hiring for blank. i'd love to be a part of your team. Do have a few mins to chat on blank about whay you guys are doing? Thanks, website or public profile link 
+email extractor chrome web store extension.
+email hunter.. why you want to work for company? send personal website, why you want to work there and if you could interview there, interested in getting where they are professionally. Pick their brain, learn from them over coffee. If recommend anyone to speak to? cover letter to reach out to get connected how to solve their problems.
+ask to come by to their office to chat about there career and to learn from them.
+
+Where to find jobs? 
