@@ -1,7 +1,7 @@
 * [Development](https://github.com/joshycsm/myWiki/wiki/Development)
 * [Business](https://github.com/joshycsm/myWiki/wiki/Business)
 * [Education](https://github.com/joshycsm/myWiki/wiki/Education)
-* [Economics](https://github.com/joshycsm)
+* [Economics](https://github.com/joshycsm/myWiki/wiki/Economics)
 * [Design](https://github.com/joshycsm)
 * [Data](https://github.com/joshycsm)
 * [Audio](https://github.com/joshycsm)
