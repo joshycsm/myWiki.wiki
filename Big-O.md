@@ -38,10 +38,12 @@ console.log('Call to fnid Nemo took' + (t1-t0) + 'milliseconds')
 in js we can create a massive array const large = new Array(100).fill('nemo');
 Many factors: what programmming language you're using, how many other applications your running on your device, the performance specs of your device. Who has better code? how to measure in terms of efficiency what is good and bad code and what code scales? compare two algorithms/ functions using big o and see which one is better.
 
+## Big O and Scalability
 When we grow bigger with our input, how does
 algorithmic efficiency.
 When we talk about Big O and Scalability of code we simply mean, when we grow bigger and bigger with our input, how much does the algo or function slow down, if the list of characters / elements like characters in finding nemo in our array.as that increases, how many more operations do we need to do? this is called algorithmic efficiency. big o allows us to explain this concept. number of elments/ inputs increases we see number of operations or things we do in the loop increases!when we talk about big o and scalability of code... when we grow bigger and bigger withour input how much does it slow down? less or slower it slows down the better it is!!!!! we can calculate ohw many operations a computer will perform. Big O concerns how many steps we take in a function! amazing.
 
+## O(n)
 WE learned our very first big o notatoin for finding nemo! it's O(n)!!!! Big O of n it takes linerar time to find nemo! this N can be anything. fish hi etc. arbitrary letter. big O depends on the number of inputs, the number of fish!number of operations increase linearly with the number of inputs/elements! 
 
 Wha tif we had a compression algorithm? 
