@@ -1,6 +1,6 @@
 * [Development](https://github.com/joshycsm/myWiki/wiki/Development)
 * [Business](https://github.com/joshycsm/myWiki/wiki/Business)
-* [Education](https://github.com/joshycsm)
+* [Education](https://github.com/joshycsm/myWiki/wiki/Education)
 * [Economics](https://github.com/joshycsm)
 * [Design](https://github.com/joshycsm)
 * [Data](https://github.com/joshycsm)
