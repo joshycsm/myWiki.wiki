@@ -1,4 +1,4 @@
-* [Development](https://github.com/joshycsm)
+* [Development](https://github.com/joshycsm/myWiki/wiki/Development)
 * [Business](https://github.com/joshycsm)
 * [Education](https://github.com/joshycsm)
 * [Economics](https://github.com/joshycsm)
