@@ -1,1 +1,1 @@
-Welcome to the myWiki wiki!
+Welcome to my knowledge wiki!
