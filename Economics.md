@@ -3,5 +3,5 @@
 * Antifragile - NNT
 * The Thomas Sowell Reader - Thomas Sowell
 * The Housing Boom & Bust - Thomas Sowell
-* Naked Economics - Wheelan
+* [Naked Economics](https://github.com/joshycsm/myWiki/wiki) - Wheelan
 * Dear Undercover Economist - Tim Harford
