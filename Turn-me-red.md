@@ -1,0 +1,1 @@
+[Turn me red <a href="https://yoursite.com/new-link-to-replace/"> Red </a>](https://yoursite.com/new-link-to-replace/)
