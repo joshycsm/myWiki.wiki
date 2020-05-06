@@ -10,6 +10,6 @@
 
 6. Requirement: careful research into the company, its products, the manager, the team people's GitHubs, and business/industry news about the company and its competitors, etc.
 
-7 Anticipate: What is the manager worrying about now, without anyone telling you. Then show them a sample of your possible solution--- again, without anyone asking you. Show your flexibility about being able to take what someone tells you in a first phone interview and build something with it before the second.
+7. Anticipate: What is the manager worrying about now, without anyone telling you. Then show them a sample of your possible solution--- again, without anyone asking you. Show your flexibility about being able to take what someone tells you in a first phone interview and build something with it before the second.
 
 🏰
