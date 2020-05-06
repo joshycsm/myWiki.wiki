@@ -14,7 +14,7 @@
 * **Focus on one language/technology**. Sell yourself at the "master of X," and kill yourself in the gym to really be the master. Be able to go to a whiteboard, with no notes, to teach a software team about X.
 
 ### Pick a good book on your chosen language. Read and code it from scratch, cover to cover.
-1. Read Eloquent JavaScript. You can actually build 5 cool projects if you actually finished all 21 chapters! (a robot, your own programming language, a platform game, a pixel art editor (like Microsoft Paint), and a skill-sharing website)
+1. Read [Eloquent JavaScript](https://eloquentjavascript.net/). You can actually build 5 cool projects if you actually finished all 21 chapters! (a robot, your own programming language, a platform game, a pixel art editor (like Microsoft Paint), and a skill-sharing website)
 2. This lack of advanced knowledge about your main language is what kills you in job interviews.
 3. [Project Euler](https://projecteuler.net/archives)
 4. How do you run a Ruby program?
