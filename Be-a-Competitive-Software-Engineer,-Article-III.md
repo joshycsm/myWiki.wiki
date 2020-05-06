@@ -1,4 +1,4 @@
-### List the top (3 - 5) skills and characteristics you are looking for in a candidate Untapped potential is not always immediately self-evident to others: 
+### List the top (3 - 5) skills and characteristics you are looking for in a candidate Untapped potential is not always immediately self-evident to others during the stage a candidate begins to release their true capabilities: 
 1. - Determination - I look for people that will be able to weather the storm with me when things get difficult. One of the most important skills to have! Software is hard, and I need people to stand by my side to work through that.
 1. - Passion - Having a passion for this work is what makes pushing through to solve the unsolvable possible
 1. - Intelligence - I look for smart people, even if they may not have the exact skills required. Smart people will be able to pick up anything.
