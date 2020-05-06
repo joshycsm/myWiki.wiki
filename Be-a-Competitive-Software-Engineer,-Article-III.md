@@ -9,7 +9,7 @@
 * If possible, get paid work in 1 language at least 2 years, till you get to mid or senior level, before you even think of switching languages.
 * To do front end, master JavaScript. For backend, master Javascript/Ruby/Python/Java.
 * For mobile, master Java/Kotlin or Switch/Objective-C
-* **You need at least 2 years of intensive daily practice in any language to fell just so-so in it.** How long did it take you to master English, Spanish, Chinese, etc?
+* **You need at least 2 years of intensive daily practice in any language to feel just so-so in it.** How long did it take you to master English, Spanish, Chinese, etc?
 * Don't jump around between languages, like most bootcamps. Companies hire you because you're an expert on 1 language, not mediocre in 3.
 * **Focus on one language/technology**. Sell yourself at the "master of X," and kill yourself in the gym to really be the master. Be able to go to a whiteboard, with no notes, to teach a software team about X.
 
