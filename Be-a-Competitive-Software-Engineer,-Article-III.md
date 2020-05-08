@@ -18,3 +18,5 @@
 2. This lack of advanced knowledge about your main language is what kills you in job interviews.
 3. [Project Euler](https://projecteuler.net/archives)
 4. How do you run a Ruby program?
+
+### Write software test
