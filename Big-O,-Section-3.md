@@ -114,5 +114,32 @@ Wha tif we had a compression algorithm?
 * For one after the other indentation you add, anything that happens with indentation that is nested you multiply!
 * Different inputs should have different variables
 
-### Big O Rule 4 ()
-*
+### Big O Rule 4 (Drop Non Dominants)
+* for loop has O(n) another for loop will add + this one has two for loops nested so n^2
+* drop non dominant terms! O(n + n^2) => O(n^2)
+* WE care about the most dominant term.
+* three nested loops or more is usually a really bad idea... probably a better way. Non-efficient. Slow running programming.
+
+### Big O Cheat Sheet
+* A few unmentioned will come up when we discuss data structures and algorithms:
+  * O(log N) - Logarithmic - usually searching algorithms have log(n) if they are sorted (Binary search)
+  * O(n*log(n)) Log Linear - Sorting operations usually
+  * O(2^N) Exponential - recursive algorithms that solve a problem of size N
+  * O(n!) - you are adding a loop for every element!
+* Iterating through half a collection is still O(n)
+* Two separate collections: O(a * b)
+* What can cause time in a function
+  * Operations (+, -, *, /)
+  * Comparisons ( <, >, ==)
+  * Looping (for, while)
+  * Outside Function call (function()) => a function inside of a function
+* Rule Book
+  * Always worst Case
+  * Remove Constants
+  * Different inputs should have different variables. O(a+b). A and B arrays nested would be O(a*b); + for steps in order, * for nested steps
+  * Drop Non-dominant terms; most dominant term is gonna be the most important thing affecting your code in terms of Big O.
+* What causes Space complexity?
+  * Variables
+  * Data Structures
+  * Function Call
+  * Allocations
