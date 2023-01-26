@@ -5,3 +5,4 @@
 * [Design - incomplete](https://github.com/joshycsm)
 * [Data - incomplete](https://github.com/joshycsm)
 * [Audio - incomplete](https://github.com/joshycsm)
+* [Now Thoughts](https://github.com/joshycsm/myWiki/wiki/Now)
